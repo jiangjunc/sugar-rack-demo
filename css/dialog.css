@@ -1,0 +1,401 @@
+#overlay:not(:empty),
+.veil {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  display: grid;
+  place-items: center;
+}
+.veil {
+  background: #320f2340;
+}
+.frame {
+  position: relative;
+  width: max-content;
+  min-width: 710px;
+  max-width: 1510px;
+  padding: 58px 60px;
+  border-radius: 46px;
+  background:
+    linear-gradient(#ffedd450, #2f0d060a 9%, #220c0419 77%, #17030052),
+    repeating-linear-gradient(16deg, #2915042e 0 1px, #ffcf9b22 1px 2px, transparent 2px 5px),
+    url(weave.svg);
+  box-shadow:
+    inset 0 8px 10px #ffedda5e,
+    inset 0 -6px 13px #2c0e05bb,
+    0 6px 2px #402018,
+    0 23px 26px #35100888;
+  animation: pop 0.25s ease-out;
+}
+.frame:before {
+  position: absolute;
+  content: '';
+  inset: 25px;
+  border: 6px dashed #ffead6;
+  border-radius: 22px;
+  filter: drop-shadow(0 3px 1px #31160c);
+  pointer-events: none;
+}
+.frame > .cross {
+  position: absolute;
+  right: -24px;
+  top: -24px;
+}
+.frame h1 {
+  position: absolute;
+  margin: 0;
+  top: -37px;
+  left: 45px;
+  font-size: 47px;
+  line-height: 1.16;
+  font-weight: 500;
+  color: #fff8ec;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 17px #3a2018;
+  background: #3a2018;
+  border-radius: 16px;
+  padding: 3px 10px;
+  box-shadow: 0 6px 0 #26120cc7;
+}
+.inside {
+  position: relative;
+  background: repeating-linear-gradient(135deg, #fffaf56b 0 32px, transparent 32px 64px), #eee1d2;
+  border-radius: 14px;
+  padding: 47px;
+  text-align: center;
+  box-shadow:
+    inset 0 4px 13px 6px #613c2740,
+    0 0 0 3px #2914074d,
+    0 6px 4px #fff9e67d;
+}
+.summary,
+.short {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  font-size: 35px;
+  margin-bottom: 29px;
+}
+.inside p {
+  font-size: 26px;
+  font-weight: 500;
+}
+.inside p:last-of-type {
+  margin-bottom: 38px;
+}
+.inside > .btn {
+  margin: 4px 7px;
+}
+.voting {
+  background: #2e110516;
+}
+.voting .frame {
+  width: 1500px;
+  height: 837px;
+  translate: 0 12px;
+  padding: 58px 60px;
+}
+.voting .inside {
+  height: 100%;
+  padding: 47px 33px 30px;
+}
+.cards,
+.controls,
+.packs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.theme.btn {
+  position: relative;
+  display: block;
+  padding: 12px 12px 0;
+  width: 416px;
+  height: 547px;
+  background: linear-gradient(#fff, #fcf6eb);
+  border: 2px solid #ccb599;
+  border-radius: 18px;
+  font-size: 30px;
+  font-weight: 500;
+  box-shadow:
+    0 5px #c6ab91,
+    inset 0 -6px #ebdccc,
+    inset 0 1px 6px #cfb7a088;
+}
+.theme .cover {
+  position:relative;
+  height: 409px;
+  display:grid;
+  place-items:center;
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 45% 30%, #fffff9, #ffe2e4);
+  box-shadow: inset 0 0 0 2px #eac3b4;
+}
+.theme:nth-child(2) .cover {background:radial-gradient(ellipse at 45% 30%, #fffaf5, #e4def1)}
+.theme:nth-child(3) .cover {background:radial-gradient(ellipse at 45% 30%, #fffffc, #ffebc6)}
+.cover > img {width:382px;height:370px;margin-top:25px;filter:drop-shadow(2px 8px 6px #67354236)}
+.cover strong {position:absolute;top:9px;left:0;width:100%;font:italic 800 18px Georgia;letter-spacing:3px;color:#a5595d}
+.keywords {display:flex;gap:9px;justify-content:center;margin-top:14px}
+.keywords b {font:600 18px 'Microsoft YaHei';color:#925343;background:#f7e6d5;padding:2px 13px;border-radius:22px}
+.theme.voted {
+  border-color: #e14e81;
+  outline: 5px solid #ffa4c5;
+  background: #fff3f8;
+}
+.collage {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.collage img {
+  position: absolute;
+  width: 45%;
+  height: 99%;
+  filter: drop-shadow(1px 3px 2px #91544b45);
+}
+.collage img:first-child {
+  left: -3%;
+  rotate: -9deg;
+}
+.collage img:nth-child(2) {
+  width: 57%;
+  z-index: 1;
+}
+.collage img:nth-child(3) {
+  right: -3%;
+  rotate: 9deg;
+}
+.theme .collage,
+.rank .collage {
+  height: 161px;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #ead7c1, #f9f2e6 61%, #efe1cb);
+  box-shadow: inset 1px 6px 7px #69422238;
+  border: 2px solid #cfb69a;
+}
+.theme .collage img {
+  height: 108%;
+  width: 48%;
+}
+.theme .collage img:first-child {
+  left: -5%;
+  top: 6%;
+}
+.theme .collage img:nth-child(2) {
+  width: 58%;
+  height: 119%;
+  top: -9%;
+}
+.theme .collage img:nth-child(3) {
+  right: -4%;
+  top: 5%;
+}
+.theme span {
+  display: block;
+  line-height: 74px;
+  font-weight: 700;
+}
+.theme em {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: -18px;
+  right: 5px;
+  width: 94px;
+  height: 55px;
+  border: 2px solid #edb9b8;
+  border-radius: 10px;
+  background: linear-gradient(#ffd3dc, #ffc1d3);
+  font:
+    900 34px 'Arial Black',
+    'Segoe UI';
+  box-shadow: 0 2px #ac7f6169;
+}
+.leader {
+  position: absolute;
+  left: 0;
+  top: -31px;
+  rotate: -18deg;
+  filter: drop-shadow(0 3px 1px #b27435aa);
+  z-index: 3;
+}
+.controls {
+  margin-top: 43px;
+}
+.controls .btn {
+  height: 66px;
+  font-size: 26px;
+  width: 198px;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 4px #fff9,
+    inset 0 -6px #81401926,
+    0 3px var(--edge);
+}
+.controls .pink {
+  width: 228px;
+  font-family: 'Arial Black', 'Segoe UI';
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: var(--ink);
+}
+.countdown {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  width: 544px;
+  height: 57px;
+  border-radius: 11px;
+  background: #4c2a1e;
+  border: 4px solid #31180f;
+  color: #fff5eb;
+  box-shadow: inset 0 4px 3px #0003;
+}
+.countdown div {
+  position: absolute;
+  inset: 3px;
+  width: 60%;
+  max-width: calc(100% - 6px);
+  border-radius: 6px;
+  background: linear-gradient(#fff6f5, #ffc7d6 35%, #ffa4c0 88%, #e65f8d);
+  transition: width 0.2s;
+}
+.countdown b {
+  position: relative;
+  font-size: 21px;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px #341e15;
+  text-shadow: 0 2px 1px #432115;
+}
+.choices,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 19px;
+  overflow: auto;
+  max-height: 489px;
+  margin-bottom: 20px;
+  padding: 10px 17px 17px;
+}
+.choices .btn {
+  min-width: 277px;
+  font-size: 24px;
+}
+.grid .btn {
+  height: 202px;
+  flex-direction: column;
+  font-size: 23px;
+  min-width: 245px;
+}
+.grid img {
+  height: 145px;
+}
+.stations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 15px;
+}
+.try img {
+  height: 550px;
+  filter: drop-shadow(0 12px 12px #763d3855);
+}
+.rank .collage {
+  height: 400px;
+}
+.topup {
+  background: #32112122;
+}
+.veil.topup .frame {
+  margin: 0;
+}
+body:has(.rail:not(.paid)) .topup .frame,
+body:not(:has(.rail.paid)) .topup .frame {
+  translate: 0 0;
+  scale: 1;
+}
+.topup .frame {
+  width: 1388px;
+  scale: 0.88;
+  translate: -280px 129px;
+}
+.topup .inside {
+  padding: 27px 27px 31px;
+}
+.short {
+  position: relative;
+  margin: 0 0 41px;
+  font-size: 38px;
+}
+.short > div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: absolute;
+  right: 8px;
+  font-size: 30px;
+}
+.short > b {
+  color: #c23658;
+  font-size: 49px;
+}
+.pack.btn {
+  position: relative;
+  flex-direction: column;
+  justify-content: end;
+  height: 321px;
+  border-radius: 23px;
+  width: 225px;
+  padding: 17px 8px;
+  gap: 14px;
+  background: linear-gradient(#fff9e9, #fffaf4 42%, #fce5cf);
+  font-size: 38px;
+}
+.pack em.btn {
+  position: absolute;
+  top: -16px;
+  right: -11px;
+  min-width: 105px;
+  rotate: 5deg;
+  font:
+    900 26px 'Segoe UI',
+    'Microsoft YaHei';
+  z-index: 2;
+}
+.pack span.btn {
+  width: 94%;
+  height: 64px;
+  font-size: 32px;
+  border-radius: 14px;
+}
+.stack {
+  position: relative;
+  height: 114px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.stack i {
+  position: absolute;
+  bottom: var(--y);
+  translate: var(--x) 0;
+  rotate: var(--r);
+  filter: drop-shadow(1px 4px 0 #60342033);
+}
+.stack span {
+  position: absolute;
+  top: -5px;
+  right: 14px;
+  color: #ffc52a;
+  text-shadow: 0 2px #b76617;
+}
+.stack span:last-child {
+  top: 51px;
+  left: 16px;
+  right: auto;
+  font-size: 31px;
+}

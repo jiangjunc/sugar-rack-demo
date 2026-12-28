@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>SUGAR RACK · 折扣结束！试玩 Demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./css/game.css" />
+    <link rel="stylesheet" href="./css/shop.css" />
+    <link rel="stylesheet" href="./css/dialog.css" />
+    <link rel="stylesheet" href="./css/editor.css" />
+    <link rel="stylesheet" href="./css/show.css" />
+    <link rel="stylesheet" href="./css/club.css" />
+  </head>
+  <body>
+    <main>
+      <nav id="stations" aria-label="大厅货柜"></nav>
+      <div id="view"></div>
+      <div id="hud"></div>
+      <div id="overlay"></div>
+      <div id="feedback" role="status"></div>
+      <div id="debug"></div>
+      <div id="loading"><b>SUGAR RACK</b><span>折 扣 结 束</span><i></i></div>
+    </main>
+    <script>
+      const stage = document.querySelector('main')
+      function fit() {
+        stage.style.transform =
+          'translate(-50%,-50%) scale(' + Math.min(innerWidth / 1920, innerHeight / 1080) + ')'
+      }
+      fit()
+      window.addEventListener('resize', fit)
+    </script>
+    <script src="./app.js"></script>
+  </body>
+</html>

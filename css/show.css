@@ -1,0 +1,318 @@
+.review {
+  background:
+    radial-gradient(ellipse, #fff6ea 40%, #ffe3dcab),
+    repeating-linear-gradient(45deg, #f8b9ce 0 3px, transparent 3px 75px),
+    repeating-linear-gradient(-45deg, #f8b9ce 0 3px, transparent 3px 75px), #f9cdd0;
+}
+.review header {
+  position: absolute;
+  top: 22px;
+  justify-content: center;
+  width: 100%;
+  font-size: 26px;
+}
+.ratingCard {
+  position: absolute;
+  width: 798px;
+  height: 798px;
+  left: 561px;
+  top: 117px;
+  padding: 17px;
+  border: 4px solid #b18365;
+  box-shadow:
+    0 7px #b27e5e,
+    0 16px 37px #68262240,
+    inset 0 0 0 5px white;
+}
+.ratingCard .flat {
+  border-radius: 14px;
+  outline: 3px solid #ccaa91;
+}
+.sticker.btn {
+  position: absolute;
+  right: -41px;
+  bottom: 37px;
+  rotate: -10deg;
+  font-size: 32px;
+  border-radius: 30px;
+  padding: 0 26px;
+  outline: 6px solid white;
+}
+.author {
+  position: absolute;
+  right: 1400px;
+  top: 150px;
+  background: #51261fe8;
+  border: 4px solid #fff6df;
+  padding: 11px 32px;
+  color: white;
+  font-size: 32px;
+  border-radius: 44px;
+  box-shadow: 0 5px 0 #9f6756;
+}
+.tipCard {
+  position: absolute;
+  bottom: 94px;
+  left: 55px;
+  width: 431px;
+  padding: 0 29px 31px;
+  font-size: 26px;
+  line-height: 2.1;
+}
+.tipCard h3 {
+  background: var(--stripe), #ffd2dc;
+  border-radius: 18px;
+  margin: -25px 32px 14px;
+  text-align: center;
+  border: 3px solid #c87789;
+  box-shadow: 0 5px #d59399;
+}
+.tipCard svg {
+  margin-right: 5px;
+}
+.rating {
+  position: absolute;
+  bottom: 24px;
+  width: 840px;
+  left: 540px;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+  height: 108px;
+}
+.rating .btn {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  width: 104px;
+  fill: #fffbed;
+  stroke: #ba997e;
+  padding: 0;
+  filter: drop-shadow(0 5px 0 #b98153);
+}
+.rating .lit,
+.rating .btn:hover,
+.rating .btn:has(~ .btn:hover) {
+  fill: url(#stargold);
+  stroke: #bd7021;
+  filter: drop-shadow(0 4px #b96929) drop-shadow(0 0 12px #ffc733);
+}
+.rating:has(:hover) .btn:hover ~ .btn {
+  fill: #fffbed;
+  stroke: #ba997e;
+}
+.rating button.btn:hover {
+  scale: 1.16;
+  translate: 0 -6px;
+}
+.reactions {
+  display: grid;
+  gap: 21px;
+  position: absolute;
+  top: 156px;
+  right: 62px;
+}
+.reactions .btn {
+  width: 96px;
+  height: 96px;
+  font-size: 54px;
+  border-radius: 50%;
+}
+.air {
+  position: absolute;
+  right: 180px;
+  top: 143px;
+  width: 321px;
+  height: 620px;
+  pointer-events: none;
+}
+.air i {
+  position: absolute;
+  font-style: normal;
+  color: #f27693;
+  bottom: 0;
+  filter: drop-shadow(0 3px 1px #76232533);
+  animation: floatUp 2.7s ease-out forwards;
+}
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    scale: 0.25;
+  }
+  20% {
+    opacity: 1;
+    scale: 1.1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: var(--wind) -590px;
+    rotate: 16deg;
+  }
+}
+.prizeNote {
+  position: absolute;
+  bottom: 159px;
+  right: 45px;
+  padding: 24px 32px;
+  font-size: 26px;
+}
+.nextPage {
+  position: absolute;
+  bottom: 44px;
+  right: 52px;
+  width: 228px;
+}
+.result {
+  position: absolute;
+  right: 47px;
+  top: 44px;
+  width: 688px;
+  height: 990px;
+  padding: 24px 35px;
+  background: var(--stripe), #fff4e5;
+  border-radius: 32px;
+  border: 5px solid #a36a44;
+  box-shadow:
+    inset 0 0 0 6px white,
+    0 6px 0 #7a3b26,
+    0 18px 45px #45132263;
+  display: flex;
+  flex-direction: column;
+  animation: slidein 0.42s ease-out;
+  font-size: 25px;
+}
+@keyframes slidein {
+  from {
+    translate: 110% 0;
+  }
+}
+.resultHead,
+.totalPrize,
+.endActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.resultHead {
+  font-size: 32px;
+  background: var(--stripe), linear-gradient(#ffdee0, #ffb1c9);
+  border-radius: 18px;
+  border: 3px solid #bc6174;
+  box-shadow: 0 4px #df8396;
+  height: 78px;
+}
+.resultsList {
+  margin-top: 18px;
+  background: #fffaf2;
+  border: 2px solid #dec2a5;
+  border-radius: 19px;
+  overflow: hidden;
+}
+.resultsList > div {
+  display: grid;
+  grid-template-columns: 90px 1fr 112px 143px;
+  height: 57px;
+  align-items: center;
+  border-bottom: 2px solid #efdfcf;
+}
+.resultsList span:not(:nth-child(2)) {
+  text-align: center;
+}
+.resultsList > div:first-child {
+  background: #f9e2c6;
+  font-size: 22px;
+  height: 46px;
+}
+.resultsList > div:not(:first-child) > span:first-child {
+  font-size: 30px;
+}
+.resultsList svg {
+  margin-right: 7px;
+}
+.myRow {
+  background: #ffdbe3;
+  color: #a13252;
+}
+.breakdown {
+  display: grid;
+  gap: 1px;
+  margin: 16px 13px;
+  flex: 1;
+  align-content: space-evenly;
+}
+.breakdown > div {
+  display: flex;
+  justify-content: space-between;
+}
+.totalPrize {
+  border-top: 4px dashed #b98970;
+  color: #aa3453;
+  font-size: 36px;
+  padding: 12px;
+}
+.totalPrize b {
+  font-size: 48px;
+}
+.endActions {
+  gap: 22px;
+  padding: 0 0 12px;
+}
+.endActions button {
+  flex: 1;
+  height: 74px;
+  font-size: 30px;
+}
+.championSpark {
+  position: absolute;
+  top: 36px;
+  left: 50%;
+  translate: -50% 0;
+  padding: 12px 45px;
+  border: 3px solid white;
+  font-size: 40px;
+  border-radius: 40px;
+  color: #7e3f23;
+  background: var(--stripe), #ffe69a;
+  box-shadow: 0 6px #b77d3e;
+  animation: pop 0.32s;
+}
+.confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.confetti i {
+  position: absolute;
+  color: #fff4b0;
+  filter: drop-shadow(0 0 6px gold);
+  font-style: normal;
+  animation: glint 1.6s ease-in-out infinite alternate;
+}
+@keyframes glint {
+  0% {
+    scale: 0.2;
+    rotate: 0deg;
+    opacity: 0.3;
+  }
+  100% {
+    scale: 1.25;
+    rotate: 48deg;
+  }
+}
+
+/* 结算时弱化两侧卖场灯牌，让冠军画框和实际得分保持清晰。 */
+.confetti:has(+ .result)::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  backdrop-filter:blur(15px);
+  background:#81324d38;
+  mask-image:linear-gradient(90deg,black 11%,transparent 16%,transparent 44%,black 48%);
+}
+
