@@ -1,4 +1,12 @@
 /* 大厅、货柜与织边弹窗 */
+.goldBean, .goldBean svg {
+  width:var(--diameter) !important;
+  height:var(--diameter) !important;
+  aspect-ratio:1 / 1;
+  flex-shrink:0;
+  padding:0;
+  position:static;
+}
 .goldBean {
   display: inline-block;
   flex: none;
@@ -391,99 +399,6 @@
 .enlarged {
   width: 660px;
   margin: 0 auto 22px;
-}
-.podium {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 29% 53%, #ad3a5573, #472131b3);
-  backdrop-filter: blur(17px);
-  padding: 124px 0 0 34px;
-  color: #fff7dd;
-}
-.podium h2,
-.podium p {
-  text-align: center;
-  width: 1090px;
-}
-.podium h2 {
-  position: relative;
-  top: -74px;
-  font-size: 54px;
-  letter-spacing: 6px;
-  margin: 0;
-  text-shadow: 0 4px 1px #742432;
-}
-.podium p {
-  font-size: 24px;
-  margin: 63px 0;
-}
-.podium > div {
-  display: flex;
-  align-items: end;
-  gap: 15px;
-  height: 625px;
-}
-button.laureate {
-  position: relative;
-  width: 332px;
-  border-radius: 28px;
-  height: auto;
-  padding: 13px;
-  display: block;
-  background: linear-gradient(#ffe7f0, #ffbac7);
-  border: 5px solid #fff4d7;
-  color: #772245;
-  box-shadow:
-    0 7px #db819b,
-    0 17px #843f48,
-    0 26px 30px #56212480;
-}
-.laureate .flat {
-  border-radius: 16px;
-}
-.laureate header {
-  position: absolute;
-  top: -90px;
-  left: 50%;
-  translate: -50%;
-  font: italic 900 62px Georgia;
-  color: #ffceda;
-  text-shadow: 0 4px #632139;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.laureate footer {
-  margin: 11px 0 3px;
-  font-size: 25px;
-}
-.laureate.rank0 {
-  width: 396px;
-  bottom: 51px;
-  background: linear-gradient(#fff8ce, #ffcc75);
-  box-shadow:
-    0 7px #ebab4a,
-    0 17px #ad6034,
-    0 26px 45px #53212480,
-    0 0 60px #ffd07670;
-}
-.laureate.rank0 header {
-  top: -181px;
-  color: #ffe493;
-}
-.rank0 header svg {
-  color: #7c3924;
-  filter: drop-shadow(0 0 15px #ffcd67);
-}
-.laureate.rank2 {
-  background: linear-gradient(#ffeee0, #ebb28a);
-  box-shadow:
-    0 7px #c6795a,
-    0 17px #924731,
-    0 26px 30px #56212480;
-}
-.rank2 header {
-  color: #ffc896;
 }
 .result {
   width: 714px;
@@ -1035,3 +950,38 @@ body:has(.mini) .jewelry.focused .lifted img {
   width: 1230px;
   max-width: 1230px;
 }
+
+/* R2 */
+.arrivals section {display:grid;grid-template-columns:repeat(6,1fr)}
+.vipOnly .showcase {background:radial-gradient(ellipse,#fffdf1 10%, #fff0dcda 40%, #ed8ba591 74%,#bc516f),repeating-conic-gradient(#fee7c4 0deg 8deg,#ffbfb9 8deg 16deg)}
+.vipOnly .showcase img {height:464px;width:456px}
+.vipOnly .showcase small {background:linear-gradient(#a73b59,#731e42);border:2px solid #ffc78e;letter-spacing:2px}
+.club .bgGrid > button {height:232px;display:flex;flex-flow:column;gap:8px;font-size:22px}
+.club .bgGrid .swatch {flex:none;width:100%;height:104px}
+.club .bgGrid .btn.green,.bgStatus {width:260px;height:50px;justify-content:center;display:flex;align-items:center}
+.bgStatus {border-radius:30px;color:#983356;background:#ffdeea;border:2px solid #df9b98}
+.library.expanding .books {max-height:342px}
+.books .flat .layer img {max-width:none;max-height:none}
+.expandAlbum {position:relative;padding:14px 30px 26px;border:4px solid #b98664;background:#fffbef;border-radius:22px;width:840px;margin:20px auto;box-shadow:0 6px #d5ab90, 0 14px 27px #96522c42}
+.expandAlbum h2,.expandAlbum p {margin:0 0 16px}
+.expandAlbum h2 {font-size:34px;color:#903651}
+.expandAlbum .btn {margin:0 10px}
+.contest .frame h1 {font-size:46px;top:22px;-webkit-text-stroke:5px #fff4dc;white-space:nowrap}
+.contest .frame:not(:has(h1)) .inside {padding-top:94px}
+.timeRewards {margin:26px 0;display:grid;grid-template-columns:265px 1fr;gap:25px}
+.timeRewards aside,.timeRewards section button {display:flex;flex-direction:column;justify-content:center;align-items:center}
+.timeRewards aside {background:radial-gradient(ellipse at 50% 28%,#fff,#ffdfda);border:3px solid #e9aca1;border-radius:22px;box-shadow:inset 0 0 0 5px #fff8db;font-size:23px}
+.timeRewards aside strong {font-size:49px;margin-top:10px}
+.timeRewards aside small {margin:30px 0 4px}
+.timeRewards aside b {color:#97254a;font-size:29px}
+.timeRewards section {display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.timeRewards section button {gap:4px;height:132px;font-size:22px;padding:6px}
+.timeRewards section button strong {font-size:28px}
+.timeRewards section button small {color:#845948}
+.timeRewards .green small {color:#305520;font-size:21px}
+.timeRewards .taken {opacity:.78;box-shadow:none}
+.timeRewards .taken small {color:#42682b}
+.hourTrack {position:relative;border-radius:20px;overflow:hidden;background:#713f33;color:white;font-size:22px;line-height:42px;text-shadow:0 2px 3px #562334}
+.hourTrack i {position:absolute;inset:0;background:var(--stripe),linear-gradient(#ffacc1,#d65475)}
+.hourTrack b {position:relative}
+.sale em {display:inline-flex;align-items:center;gap:3px}

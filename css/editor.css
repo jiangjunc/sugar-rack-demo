@@ -377,7 +377,7 @@
 .ward:hover img {
   scale: 1.08;
 }
-.ward span {
+.ward > button > span:not(.goldBean) {
   position: absolute;
   left: -3px;
   top: -10px;
@@ -419,7 +419,7 @@
   font: 900 35px Arial;
   width: 44px;
 }
-.sale span {
+.sale > button > span:not(.goldBean) {
   background: linear-gradient(#f0534b, #cf3733);
   font-size: 20px;
   padding: 4px 12px;
@@ -581,7 +581,7 @@ body:has(.result) #debug {
 }
 
 .colorBox {max-width:1040px;flex-wrap:wrap}
-.ward span {padding:4px 11px}
-.sale span {font-size:18px}
-.closet {grid-auto-rows:calc((100% - 44px)/3);padding-bottom:9px;row-gap:23px}
+.ward > button > span:not(.goldBean) {padding:4px 11px}
+.sale > button > span:not(.goldBean) {font-size:18px}
+.closet {grid-auto-rows:187px;padding-bottom:130px;row-gap:23px;scroll-snap-type:none}
 .ward i {top:22px}

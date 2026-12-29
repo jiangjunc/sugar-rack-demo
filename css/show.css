@@ -306,13 +306,98 @@
   }
 }
 
-/* 结算时弱化两侧卖场灯牌，让冠军画框和实际得分保持清晰。 */
-.confetti:has(+ .result)::before {
-  content:'';
-  position:absolute;
-  inset:0;
-  backdrop-filter:blur(15px);
-  background:#81324d38;
-  mask-image:linear-gradient(90deg,black 11%,transparent 16%,transparent 44%,black 48%);
+.voteLoad {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse, #ffd9df, #b6436d 83%), #f87896;
 }
-
+.voteLoad section {
+  text-align: center;
+  border-radius: 42px;
+  background: var(--stripe), #fff4e1;
+  box-shadow:
+    0 0 0 6px #ebaa6e,
+    0 0 0 15px #fff3df,
+    0 20px 64px #78294385;
+  padding: 50px 76px;
+  font-size: 27px;
+  color: #883759;
+}
+.voteLoad section div {
+  width: 448px;
+  height: 25px;
+  background: #73422b;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 4px;
+}
+.voteLoad i {
+  display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: var(--stripe), #ff9bb6;
+  animation: loadingBar 1.2s linear both;
+}
+@keyframes loadingBar {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+.selfLook {
+  font-size: 32px;
+  color: #812140;
+  border-radius: 56px;
+  border: 3px solid #bc416a;
+  padding: 21px 78px;
+  background: var(--stripe), linear-gradient(#ffdce6, #ff98b2);
+  box-shadow:
+    inset 0 0 0 4px #fff9,
+    0 6px #ae526f;
+}
+.ratingCard .layer > div {
+  animation: arrive 0.46s cubic-bezier(0.22, 0.91, 0.4, 1.23) calc(var(--order) * 0.117s) backwards;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    scale: 0.57;
+    translate: 0 -46px;
+  }
+}
+.sticker[hidden],
+.championSpark[hidden],
+.confetti[hidden] {
+  display: none !important;
+}
+.sticker:not([hidden]) {
+  animation: pop 0.32s;
+}
+.championSpark {
+  top: auto;
+  bottom: 56px;
+}
+.skipReveal.btn {
+  position: absolute;
+  right: 42px;
+  top: 36px;
+  font-size: 24px;
+  height: 57px;
+}
+.viewWinners {
+  position: absolute;
+  bottom: 42px;
+  left: 55px;
+  width: 1050px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+.viewWinners button.btn {
+  font-size: 24px;
+  height: 56px;
+}
