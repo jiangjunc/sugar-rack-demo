@@ -44,7 +44,7 @@ main > canvas,
 #loading,
 #view,
 #hud,
-#stations {
+#nearby {
   position: absolute;
   inset: 0;
 }
@@ -183,19 +183,18 @@ button.btn:not(:disabled):active {
   z-index: 10;
 }
 #hud,
-#stations,
+#nearby,
 #view {
   pointer-events: none;
 }
 #hud button,
-#stations button,
+#nearby button,
 #view > * {
   pointer-events: auto;
 }
 #hud header,
 .wallet,
-#hud aside,
-.paging {
+#hud aside {
   position: absolute;
   display: flex;
   align-items: center;
@@ -277,13 +276,7 @@ button.btn:not(:disabled):active {
   right: 25px;
   gap: 17px;
 }
-.suggest .entry {
-  height: 61px;
-  width: 216px;
-  position: fixed;
-  right: 29px;
-  bottom: 133px;
-}
+
 .recommend.btn,
 .ranking.btn {
   --edge: #c57749;
@@ -317,96 +310,9 @@ button.btn:not(:disabled):active {
   border-radius: 99px;
   font-size: 25px;
 }
-.ranking {
-  position: absolute;
-  right: 29px;
-  bottom: 32px;
-  min-width: 216px;
-  height: 76px;
-}
+
 main > canvas {
   touch-action: none;
-}
-.stationPin {
-  --edge: #c6697c;
-  --accent: #ffb3c8;
-  --lip: #e58996;
-  --ink: #86304c;
-  position: absolute;
-  transform: translate(-50%, -50%);
-  border-radius: 99px;
-  white-space: nowrap;
-  height: 67px;
-  padding: 0 24px 0 8px;
-  border: 2px solid var(--edge);
-  background: linear-gradient(#fff 0%, #fff8ee 53%, #ffe6d6 100%);
-  color: var(--ink);
-  font: 800 26px 'Microsoft YaHei', sans-serif;
-  text-shadow: 0 2px white;
-  box-shadow: inset 0 0 0 3px #fffcf1, inset 0 -5px 12px #ec9a7c49, 0 4px var(--lip),
-    0 6px var(--edge), 0 9px 15px #7622453b;
-  transition: filter .12s;
-}
-.stationPin:not([hidden]) {
-  display: flex;
-  gap: 11px;
-  align-items: center;
-}
-.stationPin:before {
-  content: '';
-  position: absolute;
-  inset: -17px -6px;
-  border-radius: inherit;
-}
-.stationPin i {
-  display: grid;
-  place-items: center;
-  background: linear-gradient(#fff5e4, var(--accent));
-  border: 1.5px solid var(--lip);
-  box-shadow: inset 0 2px 2px white, inset 0 -3px 2px #a44b5324;
-  border-radius: 50%;
-  color: #73374b;
-  width: 49px;
-  height: 49px;
-}
-.stationPin.royal {
-  --edge: #bf7838;
-  --accent: #ffce63;
-  --lip: #f5ae56;
-  --ink: #88421f;
-  background: linear-gradient(#fffef0, #fff2bf 70%, #ffda89);
-}
-.stationPin.couturePin {
-  --accent: #fac1e5;
-  --lip: #df8db7;
-  --edge: #ae597d;
-  background: linear-gradient(#fffdf8, #ffeaf2 65%, #ffd2dc);
-}
-.stationPin:after {
-  content: '';
-  position: absolute;
-  left: calc(50% - 10px);
-  top: -9px;
-  width: 17px;
-  height: 17px;
-  transform: rotate(45deg);
-  background: #fffdf9;
-  border: solid var(--edge);
-  border-width: 2px 0 0 2px;
-  border-radius: 4px 0 0;
-}
-.stationPin.royal:after {
-  transform: rotate(225deg);
-  top: auto;
-  bottom: -11px;
-  background: #ffdf94;
-  box-shadow: -2px -2px var(--lip);
-}
-.stationPin.nearest, .stationPin:hover {
-  filter: brightness(1.04) drop-shadow(0 0 9px #ffcf69);
-}
-.stationPin:active {
-  transform: translate(-50%, -45%) scale(.96);
 }
 #debug {
   position: absolute;
@@ -474,7 +380,7 @@ main,
 
 #loading.arrivals {z-index:1;gap:16px}
 #view {z-index:3}
-#stations {z-index:2}
+#nearby {z-index:2}
 .arrivals section {display:flex;gap:12px;margin:0 auto 42px}
 .arrivals .btn {width:193px;height:240px;padding:10px;flex-direction:column;font-size:21px;color:var(--ink)}
 .arrivals img {width:170px;height:172px}

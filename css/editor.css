@@ -511,10 +511,7 @@
   margin-top: 8px;
   width: 100%;
 }
-.stage.jewelry.focused .case {
-  translate: -220px 0;
-  scale: 0.75;
-}
+
 .jewel.chosen .velvet {
   outline: 8px solid #ffd887;
   filter: brightness(1.15);
