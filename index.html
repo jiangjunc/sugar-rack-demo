@@ -6,13 +6,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>SUGAR RACK · 折扣结束！试玩 Demo</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./css/game.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/shop.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/dialog.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/editor.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/show.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/club.css?v=m4b3" />
-    <link rel="stylesheet" href="./css/m4.css?v=m4b3" />
+    <link rel="stylesheet" href="./css/game.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/shop.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/dialog.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/editor.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/show.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/club.css?v=m4c1" />
+    <link rel="stylesheet" href="./css/m4.css?v=m4c1" />
   </head>
   <body>
     <main>
@@ -35,9 +35,9 @@
       ;(async () => {
         const tip = document.getElementById('load-tip')
         try {
-          const res = await fetch('./pack.js?v=m4b3')
+          const res = await fetch('./pack.js?v=m4c1')
           if (!res.ok) throw new Error('HTTP ' + res.status)
-          const total = Number(res.headers.get('content-length')) || 10558916
+          const total = Number(res.headers.get('content-length')) || 10697236
           let text = ''
           if (res.body && res.body.getReader) {
             const reader = res.body.getReader()
@@ -58,7 +58,7 @@
           if (tip) tip.textContent = '正在装配 3D 展厅与 2,484 件单品...'
           ;(0, eval)(text)
           const app = document.createElement('script')
-          app.src = './app.js?v=m4b3'
+          app.src = './app.js?v=m4c1'
           document.body.append(app)
         } catch (err) {
           if (tip) tip.textContent = '加载失败，请刷新重试：' + err.message
